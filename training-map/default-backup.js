@@ -157,7 +157,8 @@ export const DEFAULT_BACKUP = {
     "2026-11-25#0": { w: "—", r: "20分钟 / 平均配速 6:22/公里", s: "1", feel: "今天是有氧。机器显示 228千卡、平均步速 06:22 分钟/公里。坡度未记录。由配速换算约 9.4km/h。", done: true },
     "2026-11-27#0": { w: "50kg", r: "8", s: "2", feel: "", done: true },
     "2026-11-27#1": { w: "120kg", r: "12", s: "2", feel: "", done: true },
-    "2026-11-27#2": { w: "70kg", r: "12", s: "3", feel: "", done: true }
+    "2026-11-27#2": { w: "70kg", r: "12", s: "3", feel: "", done: true },
+    "2026-11-30#rest": { w: "—", r: "—", s: "—", feel: "因感冒休息一天", done: false }
   },
   plan: {
     planVersion: 2,
@@ -944,14 +945,10 @@ export const DEFAULT_BACKUP = {
         note: "减脂至 2026-12-27：75kg / 体脂 10% / LBM 67.5kg / FFMI 19.5。重量维持，不按增肌加码。每次约 1 小时。不上斜。周三跑步机 25 分钟（坡度 9 / 速度 6）。周六练完可选轻松走 15–20 分钟，不是必做。",
         days: [
           {
-            theme: "背",
-            kind: "normal",
-            exercises: [
-              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
-              { name: "双臂下拉", w: "65kg", r: "12", s: "4", feel: "动作做标准。计划 65kg×12×4，状态好再试 69kg。", done: false },
-              { name: "坐姿划船", w: "50kg", r: "12", s: "4", feel: "保持 50kg，争取从 11/16 的 8 次回到 12 次。", done: false },
-              { name: "窄距高位下拉", w: "48kg", r: "12", s: "4", feel: "", done: false }
-            ]
+            theme: "周一未练",
+            kind: "rest",
+            note: "因感冒休息一天",
+            exercises: []
           },
           {
             theme: "胸+肩A",
