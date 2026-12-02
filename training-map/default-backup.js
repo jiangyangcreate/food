@@ -158,7 +158,11 @@ export const DEFAULT_BACKUP = {
     "2026-11-27#0": { w: "50kg", r: "8", s: "2", feel: "", done: true },
     "2026-11-27#1": { w: "120kg", r: "12", s: "2", feel: "", done: true },
     "2026-11-27#2": { w: "70kg", r: "12", s: "3", feel: "", done: true },
-    "2026-11-30#rest": { w: "—", r: "—", s: "—", feel: "因感冒休息一天", done: false }
+    "2026-11-30#rest": { w: "—", r: "—", s: "—", feel: "因感冒休息一天", done: false },
+    "2026-12-01#rest": { w: "—", r: "—", s: "—", feel: "因感冒休息一天", done: false },
+    "2026-12-02#0": { w: "60/55kg", r: "4/6", s: "1+2", feel: "60kg×4×1；55kg×6×2", done: true },
+    "2026-12-02#1": { w: "55kg", r: "7", s: "4", feel: "", done: true },
+    "2026-12-02#2": { w: "单边7.5kg", r: "8", s: "4", feel: "", done: true }
   },
   plan: {
     planVersion: 2,
@@ -951,21 +955,18 @@ export const DEFAULT_BACKUP = {
             exercises: []
           },
           {
-            theme: "胸+肩A",
-            kind: "normal",
-            exercises: [
-              { name: "墙天使", w: "自重", r: "12", s: "4", feel: "热身", done: false },
-              { name: "杠铃卧推", w: "50kg", r: "10", s: "4", feel: "平卧。状态好可先测 60kg×2–3", done: false },
-              { name: "固定坐姿推胸", w: "55kg", r: "12", s: "4", feel: "座椅略高，推向下胸", done: false },
-              { name: "站姿龙门架夹胸", w: "12.5kg", r: "12", s: "4", feel: "高位往下；两侧合计", done: false },
-              { name: "固定坐姿器械推肩", w: "27.5kg", r: "12", s: "4", feel: "", done: false }
-            ]
+            theme: "周二未练",
+            kind: "rest",
+            note: "因感冒休息一天",
+            exercises: []
           },
           {
-            theme: "有氧",
+            theme: "练胸",
             kind: "normal",
             exercises: [
-              { name: "跑步机", w: "—", r: "25分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期过渡 25 分钟，不跳到 40 分钟。坡度 9 / 速度 6。", done: false }
+              { name: "平板卧推", w: "60/55kg", r: "4/6", s: "1+2", feel: "60kg×4×1；55kg×6×2", done: true },
+              { name: "坐姿推胸", w: "55kg", r: "7", s: "4", feel: "", done: true },
+              { name: "龙门架夹胸", w: "单边7.5kg", r: "8", s: "4", feel: "", done: true }
             ]
           },
           {
