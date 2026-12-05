@@ -1014,15 +1014,15 @@ export const DEFAULT_BACKUP = {
       // ── W50 ─────────────────────────────────────────────────────
       {
         week: 50,
-        note: "减脂至 2026-12-27：75kg / 体脂 10%。工作日 胸+肩/背/有氧/胸+肩/腿。周五后链腿（硬拉、坐姿腿弯举、大腿外展、倒蹬；不排深蹲）。重量取 12/4、12/5 测试。每次约 1 小时。不上斜。周三跑步机 30 分钟（坡度 9 / 速度 6）。周六练完可选轻松走 15–20 分钟，不是必做。",
+        note: "减脂至 2026-12-27：75kg / 体脂 10%。一周 胸+肩/背/有氧/核心/腿/有氧，周日休息。周五后链腿（硬拉、坐姿腿弯举、大腿外展、倒蹬；不排深蹲）。重量取 12/4、12/5 测试。每次约 1 小时。不上斜。周三、周六跑步机都是 30 分钟（坡度 9 / 速度 6）。",
         days: [
           {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
+              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
+              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
               { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
             ]
           },
@@ -1041,19 +1041,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W50，坡度 9 / 速度 6。", done: false },
-              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
-              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
+              { name: "绳索面拉", w: "15kg", r: "12", s: "2", feel: "短组。实练过 15kg×12×4，小重量更有感觉。", done: false },
+              { name: "侧卧哑铃外旋", w: "单只2kg", r: "12", s: "2", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "2", feel: "短组热身。", done: false }
             ]
           },
           {
-            theme: "胸+肩",
+            theme: "核心",
             kind: "normal",
             exercises: [
-              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4，先保持 15kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "3", feel: "", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "平板支撑", w: "自重", r: "2分钟", s: "2", feel: "12/5 测过 2 分钟×1，按 2 分钟×2，不缩短。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "侧平板支撑", w: "自重", r: "每边40秒", s: "3", feel: "短组。", done: false }
             ]
           },
           {
@@ -1067,14 +1067,13 @@ export const DEFAULT_BACKUP = {
             ]
           },
           {
-            theme: "核心",
+            theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "平板支撑", w: "自重", r: "125秒", s: "3", feel: "", done: false },
-              { name: "侧平板支撑", w: "自重", r: "每边80秒", s: "2", feel: "", done: false },
-              { name: "死虫", w: "自重", r: "每边10", s: "3", feel: "", done: false },
-              { name: "山羊挺身", w: "自重", r: "15", s: "3", feel: "", done: false },
-              { name: "脚尖勾起练习", w: "自重", r: "20", s: "3", feel: "", done: false }
+              { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "周六固定 30 分钟，不跟周三加到 35 或 40。坡度 9 / 速度 6。", done: false },
+              { name: "俯卧Y字抬臂", w: "自重", r: "12", s: "2", feel: "短组。做过 12×2。", done: false },
+              { name: "蝴蝶机反向飞鸟", w: "20kg", r: "12", s: "2", feel: "短组。做过 20kg×12×4。", done: false },
+              { name: "哑铃俯身开合", w: "10kg", r: "8", s: "2", feel: "短组。11/24 为 10kg×8×4。", done: false }
             ]
           },
           { theme: "—", kind: "rest", exercises: [] }
@@ -1083,15 +1082,15 @@ export const DEFAULT_BACKUP = {
       // ── W51 ─────────────────────────────────────────────────────
       {
         week: 51,
-        note: "减脂至 2026-12-27：75kg / 体脂 10%。工作日同 W50：胸+肩/背/有氧/胸+肩/腿。周五后链腿，不排深蹲。重量同 W50。每次约 1 小时。不上斜。周三跑步机 35 分钟（坡度 9 / 速度 6）。周六练完可选轻松走 15–20 分钟，不是必做。",
+        note: "减脂至 2026-12-27：75kg / 体脂 10%。一周同 W50：胸+肩/背/有氧/核心/腿/有氧，周日休息。周五后链腿，不排深蹲。重量同 W50。每次约 1 小时。不上斜。周三跑步机 35 分钟，周六仍 30 分钟（坡度 9 / 速度 6）。",
         days: [
           {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
+              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
+              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
               { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
             ]
           },
@@ -1110,19 +1109,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "跑步机", w: "—", r: "35分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W51，坡度 9 / 速度 6。", done: false },
-              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
-              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
+              { name: "绳索面拉", w: "15kg", r: "12", s: "2", feel: "短组。实练过 15kg×12×4，小重量更有感觉。", done: false },
+              { name: "侧卧哑铃外旋", w: "单只2kg", r: "12", s: "2", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "2", feel: "短组热身。", done: false }
             ]
           },
           {
-            theme: "胸+肩",
+            theme: "核心",
             kind: "normal",
             exercises: [
-              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4，先保持 15kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "3", feel: "", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "平板支撑", w: "自重", r: "2分钟", s: "2", feel: "12/5 测过 2 分钟×1，按 2 分钟×2，不缩短。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "侧平板支撑", w: "自重", r: "每边40秒", s: "3", feel: "短组。", done: false }
             ]
           },
           {
@@ -1136,14 +1135,13 @@ export const DEFAULT_BACKUP = {
             ]
           },
           {
-            theme: "核心",
+            theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "平板支撑", w: "自重", r: "125秒", s: "3", feel: "", done: false },
-              { name: "侧平板支撑", w: "自重", r: "每边80秒", s: "2", feel: "", done: false },
-              { name: "死虫", w: "自重", r: "每边10", s: "3", feel: "", done: false },
-              { name: "山羊挺身", w: "自重", r: "15", s: "3", feel: "", done: false },
-              { name: "脚尖勾起练习", w: "自重", r: "20", s: "3", feel: "", done: false }
+              { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "周六固定 30 分钟，不跟周三加到 35 或 40。坡度 9 / 速度 6。", done: false },
+              { name: "俯卧Y字抬臂", w: "自重", r: "12", s: "2", feel: "短组。做过 12×2。", done: false },
+              { name: "蝴蝶机反向飞鸟", w: "20kg", r: "12", s: "2", feel: "短组。做过 20kg×12×4。", done: false },
+              { name: "哑铃俯身开合", w: "10kg", r: "8", s: "2", feel: "短组。11/24 为 10kg×8×4。", done: false }
             ]
           },
           { theme: "—", kind: "rest", exercises: [] }
@@ -1152,15 +1150,15 @@ export const DEFAULT_BACKUP = {
       // ── W52 ─────────────────────────────────────────────────────
       {
         week: 52,
-        note: "减脂维持至 2026-12-27：75kg / 体脂 10%。工作日同 W50：胸+肩/背/有氧/胸+肩/腿。周五后链腿，不排深蹲。重量同 W50。每次约 1 小时。不上斜。周三跑步机 40 分钟（坡度 9 / 速度 6）。周六练完可选轻松走 15–20 分钟，不是必做。",
+        note: "减脂维持至 2026-12-27：75kg / 体脂 10%。一周同 W50：胸+肩/背/有氧/核心/腿/有氧，周日休息。周五后链腿，不排深蹲。重量同 W50。每次约 1 小时。不上斜。周三跑步机 40 分钟，周六仍 30 分钟（坡度 9 / 速度 6）。",
         days: [
           {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
+              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
+              { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
               { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
             ]
           },
@@ -1179,19 +1177,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "跑步机", w: "—", r: "40分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W52，坡度 9 / 速度 6。", done: false },
-              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
-              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
+              { name: "绳索面拉", w: "15kg", r: "12", s: "2", feel: "短组。实练过 15kg×12×4，小重量更有感觉。", done: false },
+              { name: "侧卧哑铃外旋", w: "单只2kg", r: "12", s: "2", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "2", feel: "短组热身。", done: false }
             ]
           },
           {
-            theme: "胸+肩",
+            theme: "核心",
             kind: "normal",
             exercises: [
-              { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按周六测试 10/9/7，训练做到 8-10 即可，不冲 60kg。", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4，先保持 15kg。", done: false },
-              { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "3", feel: "", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17 记录。", done: false }
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "平板支撑", w: "自重", r: "2分钟", s: "2", feel: "12/5 测过 2 分钟×1，按 2 分钟×2，不缩短。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "侧平板支撑", w: "自重", r: "每边40秒", s: "3", feel: "短组。", done: false }
             ]
           },
           {
@@ -1205,14 +1203,13 @@ export const DEFAULT_BACKUP = {
             ]
           },
           {
-            theme: "核心",
+            theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "平板支撑", w: "自重", r: "125秒", s: "3", feel: "", done: false },
-              { name: "侧平板支撑", w: "自重", r: "每边80秒", s: "2", feel: "", done: false },
-              { name: "死虫", w: "自重", r: "每边10", s: "3", feel: "", done: false },
-              { name: "山羊挺身", w: "自重", r: "15", s: "3", feel: "", done: false },
-              { name: "脚尖勾起练习", w: "自重", r: "20", s: "3", feel: "", done: false }
+              { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "周六固定 30 分钟，不跟周三加到 35 或 40。坡度 9 / 速度 6。", done: false },
+              { name: "俯卧Y字抬臂", w: "自重", r: "12", s: "2", feel: "短组。做过 12×2。", done: false },
+              { name: "蝴蝶机反向飞鸟", w: "20kg", r: "12", s: "2", feel: "短组。做过 20kg×12×4。", done: false },
+              { name: "哑铃俯身开合", w: "10kg", r: "8", s: "2", feel: "短组。11/24 为 10kg×8×4。", done: false }
             ]
           },
           { theme: "—", kind: "rest", exercises: [] }
