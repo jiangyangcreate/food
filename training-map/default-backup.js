@@ -1022,15 +1022,15 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按 12/5 测试 10/9/7，训练做到 8-10 即可，不冲 60kg", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "12/2 是 55kg×7×4，先站稳 8 个", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 降重后保持 15kg，不继续降也不跳回 20kg", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17", done: false }
+              { name: "实力推", w: "20kg", r: "10", s: "4", feel: "用户改回 20kg；按 11/17 做过的 20kg×10×4。不再按 15kg 降重保持。", done: false },
+              { name: "哑铃开合飞鸟", w: "10kg", r: "10-12", s: "4", feel: "用户提到 10kg；上次实练是 11/17 的 7.5kg×12×4，次数略留余地。", done: false }
             ]
           },
           {
             theme: "背",
             kind: "normal",
             exercises: [
-              { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试 70×12、72.5×10，训练用 70kg，组组留 1-2 个", done: false },
+              { name: "双臂下拉", w: "72.5kg", r: "8-10", s: "4", feel: "用户改用 72.5kg；测试日 72.5kg×10，训练 8-10 次，组组留 1-2 个。", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个", done: false },
               { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "按 11/16", done: false },
               { name: "引体向上", w: "自重", r: "3-6", s: "3", feel: "11/23 自重做过 3次×3，辅助减重 20kg 做过 6次×3；做不满就用辅助", done: false }
@@ -1062,7 +1062,7 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "硬拉", w: "50kg", r: "8", s: "3", feel: "按 11/27；12/4 的 30kg×12 是时间不够，不按那个定", done: false },
               { name: "坐姿腿弯举", w: "52.5kg", r: "12", s: "4", feel: "", done: false },
-              { name: "大腿外展", w: "77kg", r: "10-12", s: "3", feel: "测试 77×12 能做完，84×8 偏重", done: false },
+              { name: "大腿外展", w: "84kg", r: "8", s: "3", feel: "用户改用 84kg；测试日 84kg×8，训练按 8 次，不冲 91kg。", done: false },
               { name: "倒蹬机", w: "120kg", r: "12", s: "3", feel: "不排深蹬", done: false }
             ]
           },
@@ -1090,15 +1090,15 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按 12/5 测试 10/9/7，训练做到 8-10 即可，不冲 60kg", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "12/2 是 55kg×7×4，先站稳 8 个", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 降重后保持 15kg，不继续降也不跳回 20kg", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17", done: false }
+              { name: "实力推", w: "20kg", r: "10", s: "4", feel: "用户改回 20kg；按 11/17 做过的 20kg×10×4。不再按 15kg 降重保持。", done: false },
+              { name: "哑铃开合飞鸟", w: "10kg", r: "10-12", s: "4", feel: "用户提到 10kg；上次实练是 11/17 的 7.5kg×12×4，次数略留余地。", done: false }
             ]
           },
           {
             theme: "背",
             kind: "normal",
             exercises: [
-              { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试 70×12、72.5×10，训练用 70kg，组组留 1-2 个", done: false },
+              { name: "双臂下拉", w: "72.5kg", r: "8-10", s: "4", feel: "用户改用 72.5kg；测试日 72.5kg×10，训练 8-10 次，组组留 1-2 个。", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个", done: false },
               { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "按 11/16", done: false },
               { name: "引体向上", w: "自重", r: "3-6", s: "3", feel: "11/23 自重做过 3次×3，辅助减重 20kg 做过 6次×3；做不满就用辅助", done: false }
@@ -1130,7 +1130,7 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "硬拉", w: "50kg", r: "8", s: "3", feel: "按 11/27；12/4 的 30kg×12 是时间不够，不按那个定", done: false },
               { name: "坐姿腿弯举", w: "52.5kg", r: "12", s: "4", feel: "", done: false },
-              { name: "大腿外展", w: "77kg", r: "10-12", s: "3", feel: "测试 77×12 能做完，84×8 偏重", done: false },
+              { name: "大腿外展", w: "84kg", r: "8", s: "3", feel: "用户改用 84kg；测试日 84kg×8，训练按 8 次，不冲 91kg。", done: false },
               { name: "倒蹬机", w: "120kg", r: "12", s: "3", feel: "不排深蹬", done: false }
             ]
           },
@@ -1158,15 +1158,15 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "平板卧推", w: "55kg", r: "8-10", s: "3", feel: "按 12/5 测试 10/9/7，训练做到 8-10 即可，不冲 60kg", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "12/2 是 55kg×7×4，先站稳 8 个", done: false },
-              { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 降重后保持 15kg，不继续降也不跳回 20kg", done: false },
-              { name: "哑铃开合飞鸟", w: "7.5kg", r: "12", s: "4", feel: "按 11/17", done: false }
+              { name: "实力推", w: "20kg", r: "10", s: "4", feel: "用户改回 20kg；按 11/17 做过的 20kg×10×4。不再按 15kg 降重保持。", done: false },
+              { name: "哑铃开合飞鸟", w: "10kg", r: "10-12", s: "4", feel: "用户提到 10kg；上次实练是 11/17 的 7.5kg×12×4，次数略留余地。", done: false }
             ]
           },
           {
             theme: "背",
             kind: "normal",
             exercises: [
-              { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试 70×12、72.5×10，训练用 70kg，组组留 1-2 个", done: false },
+              { name: "双臂下拉", w: "72.5kg", r: "8-10", s: "4", feel: "用户改用 72.5kg；测试日 72.5kg×10，训练 8-10 次，组组留 1-2 个。", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个", done: false },
               { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "按 11/16", done: false },
               { name: "引体向上", w: "自重", r: "3-6", s: "3", feel: "11/23 自重做过 3次×3，辅助减重 20kg 做过 6次×3；做不满就用辅助", done: false }
@@ -1198,7 +1198,7 @@ export const DEFAULT_BACKUP = {
             exercises: [
               { name: "硬拉", w: "50kg", r: "8", s: "3", feel: "按 11/27；12/4 的 30kg×12 是时间不够，不按那个定", done: false },
               { name: "坐姿腿弯举", w: "52.5kg", r: "12", s: "4", feel: "", done: false },
-              { name: "大腿外展", w: "77kg", r: "10-12", s: "3", feel: "测试 77×12 能做完，84×8 偏重", done: false },
+              { name: "大腿外展", w: "84kg", r: "8", s: "3", feel: "用户改用 84kg；测试日 84kg×8，训练按 8 次，不冲 91kg。", done: false },
               { name: "倒蹬机", w: "120kg", r: "12", s: "3", feel: "不排深蹬", done: false }
             ]
           },
