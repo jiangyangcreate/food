@@ -1020,7 +1020,6 @@ export const DEFAULT_BACKUP = {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
               { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
@@ -1032,16 +1031,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试日 70kg×12、72.5kg×10，训练用 70kg，组组留 1-2 个。", done: false },
-              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个，先站稳 8-10 个。", done: false },
-              { name: "窄距高位下拉", w: "48kg", r: "12", s: "4", feel: "", done: false }
+              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
+              { name: "宽握下拉", w: "57kg", r: "8", s: "4", feel: "11/18 实练 57kg×8×4。本周期不把引体向上当主项。", done: false }
             ]
           },
           {
             theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W50，坡度 9 / 速度 6。", done: false }
+              { name: "跑步机", w: "—", r: "30分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W50，坡度 9 / 速度 6。", done: false },
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
             ]
           },
           {
@@ -1087,7 +1089,6 @@ export const DEFAULT_BACKUP = {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
               { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
@@ -1099,16 +1100,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试日 70kg×12、72.5kg×10，训练用 70kg，组组留 1-2 个。", done: false },
-              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个，先站稳 8-10 个。", done: false },
-              { name: "窄距高位下拉", w: "48kg", r: "12", s: "4", feel: "", done: false }
+              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
+              { name: "宽握下拉", w: "57kg", r: "8", s: "4", feel: "11/18 实练 57kg×8×4。本周期不把引体向上当主项。", done: false }
             ]
           },
           {
             theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "跑步机", w: "—", r: "35分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W51，坡度 9 / 速度 6。", done: false }
+              { name: "跑步机", w: "—", r: "35分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W51，坡度 9 / 速度 6。", done: false },
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
             ]
           },
           {
@@ -1154,7 +1158,6 @@ export const DEFAULT_BACKUP = {
             theme: "胸+肩",
             kind: "normal",
             exercises: [
-              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身", done: false },
               { name: "坐姿推胸", w: "55kg", r: "8", s: "4", feel: "上周 55kg×7×4，先站稳 8 个。周六刚测过卧推，周一不上杠铃卧推。", done: false },
               { name: "实力推", w: "15kg", r: "12", s: "4", feel: "11/24 为 15kg×12×4（11/17 曾 20kg×10×4 后降重）。先保持 15kg，不继续降，也不跳回 20kg。", done: false },
               { name: "龙门架夹胸", w: "单边10kg", r: "10", s: "4", feel: "", done: false },
@@ -1166,16 +1169,19 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "双臂下拉", w: "70kg", r: "10-12", s: "4", feel: "测试日 70kg×12、72.5kg×10，训练用 70kg，组组留 1-2 个。", done: false },
-              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
               { name: "坐姿划船", w: "50kg", r: "8-10", s: "4", feel: "11/16 这重量做过 8 个，先站稳 8-10 个。", done: false },
-              { name: "窄距高位下拉", w: "48kg", r: "12", s: "4", feel: "", done: false }
+              { name: "高位下拉", w: "50kg", r: "12", s: "4", feel: "", done: false },
+              { name: "宽握下拉", w: "57kg", r: "8", s: "4", feel: "11/18 实练 57kg×8×4。本周期不把引体向上当主项。", done: false }
             ]
           },
           {
             theme: "有氧",
             kind: "normal",
             exercises: [
-              { name: "跑步机", w: "—", r: "40分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W52，坡度 9 / 速度 6。", done: false }
+              { name: "跑步机", w: "—", r: "40分钟 / 坡度 9 / 速度 6", s: "1", feel: "减脂期 W52，坡度 9 / 速度 6。", done: false },
+              { name: "悬垂举腿", w: "自重", r: "10", s: "4", feel: "11/21 做过自重×10×4。", done: false },
+              { name: "死虫", w: "自重", r: "10-12", s: "3", feel: "短组，少抓握。", done: false },
+              { name: "墙天使", w: "自重", r: "12", s: "3", feel: "热身，从周一挪过来。", done: false }
             ]
           },
           {
