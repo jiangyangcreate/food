@@ -175,7 +175,7 @@ export const DEFAULT_BACKUP = {
     "2026-12-14#2": { w: "30kg", r: "12", s: "4", feel: "今天实力推改为 30kg×12×4。", done: true },
     "2026-12-14#3": { w: "10kg", r: "12/12/10/10", s: "4", feel: "今天的开合飞鸟做了两组十二个两组十个；重量未改，仍 10kg。", done: true },
     "2026-12-15#0": { w: "72.5kg", r: "10", s: "4", feel: "下周每组保10冲12", done: true },
-    "2026-12-15#1": { w: "55kg", r: "8", s: "1", feel: "用户记为划船。下周维持55kg，保8冲12个每组。", done: true },
+    "2026-12-15#1": { w: "55kg", r: "8", s: "4", feel: "用户记为划船。组数写错，更正为 4 组。下周维持55kg，保8冲12个每组。", done: true },
     "2026-12-15#2": { w: "55kg", r: "12", s: "4", feel: "下周维持55kg，保持12个每组", done: true },
     "2026-12-15#3": { w: "减重40kg", r: "8", s: "2", feel: "引体向上_最宽距。辅助减重，不是加重。", done: true }
   },
@@ -1107,7 +1107,7 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "双臂下拉", w: "72.5kg", r: "10", s: "4", feel: "下周每组保10冲12", done: true },
-              { name: "坐姿划船", w: "55kg", r: "8", s: "1", feel: "用户记为划船。下周维持55kg，保8冲12个每组。", done: true },
+              { name: "坐姿划船", w: "55kg", r: "8", s: "4", feel: "用户记为划船。组数写错，更正为 4 组。下周维持55kg，保8冲12个每组。", done: true },
               { name: "高位下拉", w: "55kg", r: "12", s: "4", feel: "下周维持55kg，保持12个每组", done: true },
               { name: "引体向上", w: "减重40kg", r: "8", s: "2", feel: "引体向上_最宽距。辅助减重，不是加重。", done: true }
             ]
@@ -1175,7 +1175,7 @@ export const DEFAULT_BACKUP = {
             kind: "normal",
             exercises: [
               { name: "双臂下拉", w: "72.5kg", r: "10-12", s: "4", feel: "按 12/15，每组保10冲12", done: false },
-              { name: "坐姿划船", w: "55kg", r: "8-12", s: "4", feel: "按 12/15，维持55kg，保8冲12个每组。今天做了 1 组，下周组数未说，仍按原计划 4 组。", done: false },
+              { name: "坐姿划船", w: "55kg", r: "8-12", s: "4", feel: "按 12/15，维持55kg，保8冲12个每组。", done: false },
               { name: "高位下拉", w: "55kg", r: "12", s: "4", feel: "按 12/15，维持55kg，保持12个每组", done: false },
               { name: "引体向上", w: "自重", r: "3-6", s: "3", feel: "11/23 自重做过 3次×3，辅助减重 20kg 做过 6次×3；做不满就用辅助", done: false }
             ]
